@@ -1,0 +1,846 @@
+{
+  "puzzles": [
+    {
+      "id": 1,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "The Plane Crash",
+      "questionType": "textInput",
+      "question": "A plane crashes on the border between France and Germany. Where do they bury the survivors?",
+      "correctAnswer": "Nowhere",
+      "knownWrongAnswers": ["France", "Germany", "on the border", "anywhere", "in a cemetery", "they are dead"],
+      "hint": [
+        "Focus on the word survivors.",
+        "Think about what happens to people who live through an accident.",
+        "Starts with 'N' and means 'not anywhere'."
+      ],
+      "explanation": "Survivors are alive, so they are not buried."
+    },
+    {
+      "id": 2,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Perfect Squares",
+      "questionType": "textInput",
+      "question": "1, 4, 9, 16, ?",
+      "correctAnswer": "25",
+      "knownWrongAnswers": ["20", "21", "23", "32"],
+      "hint": [
+        "Think about squares.",
+        "Multiply integers by themselves: one x one, two x two, three x four... wait, five x five.",
+        "It's five squared, starting with 'two'."
+      ],
+      "explanation": "These are square numbers."
+    },
+    {
+      "id": 3,
+      "category": "geography",
+      "difficulty": "easy",
+      "title": "Guess the Country",
+      "questionType": "image",
+      "question": "riddle_images/brazil",
+      "correctAnswer": "Brazil",
+      "knownWrongAnswers": ["Bolivia", "Argentina", "Ecuador", "Chile"],
+      "hint": [
+        "Break down the visual clues: clothing item + letter + sick person.",
+        "This vibrant country is located in South America.",
+        "It's a prominent nation famous for football and carnivals."
+      ],
+      "explanation": "A bra + 'Z' + an ill person sounds like Bra-Z-ill (Brazil)."
+    },
+    {
+      "id": 4,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "Sunday Morning Murder",
+      "questionType": "multipleChoice",
+      "question": "A man was murdered on Sunday morning. The wife said she was sleeping. The chef said he was preparing breakfast. The gardener said he was planting tomatoes. The maid said she was getting the mail. Who is lying?",
+      "options": ["The wife", "The chef", "The gardener", "The maid"],
+      "correctAnswer": "The maid",
+      "knownWrongAnswers": ["The wife", "The chef", "The gardener"],
+      "hint": [
+        "Think about the day.",
+        "Which worker doesn't work or provide service on Sundays?",
+        "The person who mentions 'mail' delivery."
+      ],
+      "explanation": "There is no regular mail delivery on Sunday."
+    },
+    {
+      "id": 5,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Unlocking Nothing",
+      "questionType": "textInput",
+      "question": "What has keys but cannot open locks?",
+      "correctAnswer": "Piano",
+      "knownWrongAnswers": ["keychain", "locksmith", "door", "car key", "house key"],
+      "hint": [
+        "It's musical.",
+        "You play melodies on it.",
+        "It starts with 'P' and ends with 'o'."
+      ],
+      "explanation": "A piano has keys but cannot open locks."
+    },
+    {
+      "id": 6,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Look and Say",
+      "questionType": "textInput",
+      "question": "1, 11, 21, 1211, 111221, ?",
+      "correctAnswer": "312211",
+      "knownWrongAnswers": ["1111221", "121121", "211221", "311221"],
+      "hint": [
+        "Describe what you see.",
+        "Read aloud the previous number: 'one one, one two, two ones...' wait, look at 'one hundred eleven thousand two hundred twenty-one': it has three ones, two twos, one one.",
+        "Starts with 'three' (three ones, two twos, one one)."
+      ],
+      "explanation": "This is the look-and-say sequence."
+    },
+    {
+      "id": 7,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "Even Steven",
+      "questionType": "textInput",
+      "question": "2, 4, 6, 8, ?",
+      "correctAnswer": "10",
+      "knownWrongAnswers": ["9", "11", "12"],
+      "hint": [
+        "Add the same amount.",
+        "Count by twos after eight.",
+        "A double-digit number starting with 'one'."
+      ],
+      "explanation": "Each number increases by two."
+    },
+    {
+      "id": 8,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "Midnight Murder",
+      "questionType": "multipleChoice",
+      "question": "A millionaire was murdered at midnight. The cook said he was preparing breakfast. The gardener said he was planting seeds. The maid said she was folding clothes. Who is suspicious?",
+      "options": ["The cook", "The gardener", "The maid"],
+      "correctAnswer": "The cook",
+      "knownWrongAnswers": ["The gardener", "The maid"],
+      "hint": [
+        "Pay attention to the time.",
+        "Who is doing an activity meant for the morning, at twelve:zero zero AM?",
+        "The food specialist."
+      ],
+      "explanation": "Preparing breakfast at midnight is suspicious."
+    },
+    {
+      "id": 9,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "The Footrace",
+      "questionType": "textInput",
+      "question": "If you pass the person in 2nd place during a race, what place are you in?",
+      "correctAnswer": "2nd",
+      "knownWrongAnswers": ["1st", "first", "3rd", "third", "last"],
+      "hint": [
+        "You take their position.",
+        "If you overtake number two, you take their exact spot.",
+        "Your rank remains unchanged as 'second'."
+      ],
+      "explanation": "Passing the runner in second place makes you second."
+    },
+    {
+      "id": 10,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Drying Out",
+      "questionType": "textInput",
+      "question": "What gets wetter the more it dries?",
+      "correctAnswer": "Towel",
+      "knownWrongAnswers": ["sponge", "water", "sun", "clothes", "rain"],
+      "hint": [
+        "Used after showers.",
+        "You hang it up in your bathroom to absorb moisture.",
+        "Starts with 'T' and ends with 'l'."
+      ],
+      "explanation": "A towel gets wet while drying things."
+    },
+    {
+      "id": 11,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "Counting Letters",
+      "questionType": "textInput",
+      "question": "o, t, t, f, f, s, s, e, ?",
+      "correctAnswer": "n",
+      "knownWrongAnswers": ["t", "s", "e", "o", "f"],
+      "hint": [
+        "Think about spelling numbers.",
+        "One, Two, Three, Four, Five, Six, Seven, Eight...",
+        "The letter representing 'Nine'."
+      ],
+      "explanation": "These are the first letters of number words."
+    },
+    {
+      "id": 12,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "The Calendar Trick",
+      "questionType": "textInput",
+      "question": "How many months have 28 days?",
+      "correctAnswer": "12",
+      "knownWrongAnswers": ["1", "one", "February", "february", "0", "none"],
+      "hint": [
+        "Not only February.",
+        "Do other months pass through the twenty-eighth day too?",
+        "All of them! The answer is the total number of months in a year."
+      ],
+      "explanation": "All months have at least twenty-eight days."
+    },
+    {
+      "id": 13,
+      "category": "geography",
+      "difficulty": "hard",
+      "title": "Guess the Country",
+      "questionType": "image",
+      "question": "riddle_images/libya",
+      "correctAnswer": "Libya",
+      "knownWrongAnswers": ["Egypt", "Algeria", "Tunisia", "Morocco"],
+      "hint": [
+        "Combine the facial feature with an affirmative expression.",
+        "This country is situated in North Africa.",
+        "It borders the Mediterranean Sea."
+      ],
+      "explanation": "A lip + a person saying 'yeah' sounds like Lip-Yeah (Libya)."
+    },
+    {
+      "id": 14,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Prime Time",
+      "questionType": "textInput",
+      "question": "2, 3, 5, 7, ?",
+      "correctAnswer": "11",
+      "knownWrongAnswers": ["8", "9", "10"],
+      "hint": [
+        "These numbers are prime.",
+        "Next number that is only divisible by one and itself after seven.",
+        "A double-digit repdigit made of ones (eleven)."
+      ],
+      "explanation": "The sequence is prime numbers."
+    },
+    {
+      "id": 15,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "The Melting Weapon",
+      "questionType": "multipleChoice",
+      "question": "A woman was found unconscious in her office. The floor was wet and there were ice cubes nearby. What most likely happened?",
+      "options": ["The air conditioner leaked", "Someone slipped while carrying ice", "An ice sculpture melted", "A drink spilled"],
+      "correctAnswer": "An ice sculpture melted",
+      "knownWrongAnswers": ["The air conditioner leaked", "Someone slipped while carrying ice", "A drink spilled"],
+      "hint": [
+        "Think about what disappears over time.",
+        "Frozen art pieces left in warm rooms.",
+        "The option containing 'ice sculpture'."
+      ],
+      "explanation": "The murder weapon was likely a sharp ice sculpture that melted."
+    },
+    {
+      "id": 16,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Growing by Shrinking",
+      "questionType": "textInput",
+      "question": "The more you take away from me, the bigger I become. What am I?",
+      "correctAnswer": "Hole",
+      "knownWrongAnswers": ["balloon", "shadow", "silence", "age", "time"],
+      "hint": [
+        "Think physically.",
+        "Digging dirt out of the ground creates this.",
+        "Starts with 'H' and ends with 'e'."
+      ],
+      "explanation": "Removing material makes a hole larger."
+    },
+    {
+      "id": 17,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "High Five",
+      "questionType": "textInput",
+      "question": "5, 10, 15, 20, ?",
+      "correctAnswer": "25",
+      "knownWrongAnswers": ["21", "24", "30"],
+      "hint": [
+        "Constant increase.",
+        "Counting fingers on multiple hands.",
+        "Starts with 'two' and ends with 'five'."
+      ],
+      "explanation": "Each number increases by five."
+    },
+    {
+      "id": 18,
+      "category": "geography",
+      "difficulty": "hard",
+      "title": "The World Traveler",
+      "questionType": "textInput",
+      "question": "What can travel around the world while staying in the same corner?",
+      "correctAnswer": "Stamp",
+      "knownWrongAnswers": ["compass", "map", "globe", "airplane", "ship"],
+      "hint": [
+        "Think about mail.",
+        "Glued onto the top-right of letters.",
+        "Starts with 'S' and ends with 'p'."
+      ],
+      "explanation": "A stamp stays in the corner of an envelope."
+    },
+    {
+      "id": 19,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Cat and Mouse",
+      "questionType": "textInput",
+      "question": "If 3 cats catch 3 mice in 3 minutes, how long would it take 100 cats to catch 100 mice?",
+      "correctAnswer": "3 minutes",
+      "knownWrongAnswers": ["100 minutes", "100", "300 minutes", "1 minute"],
+      "hint": [
+        "Each cat catches one mouse.",
+        "Does the speed change if scale increases proportionally?",
+        "It stays exactly the same duration: 'three minutes'."
+      ],
+      "explanation": "The catching rate stays the same."
+    },
+    {
+      "id": 20,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Dividing by Three",
+      "questionType": "textInput",
+      "question": "9, 3, 1, 1/3, ?",
+      "correctAnswer": "1/9",
+      "knownWrongAnswers": ["1/6", "0", "1/3", "3"],
+      "hint": [
+        "Divide repeatedly.",
+        "What is one-third divided by three?",
+        "Fraction format with nine in the denominator."
+      ],
+      "explanation": "Each number is divided by three."
+    },
+    {
+      "id": 21,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "Taking Apples",
+      "questionType": "textInput",
+      "question": "You have 3 apples. You take away 2. How many apples do you have?",
+      "correctAnswer": "2",
+      "knownWrongAnswers": ["1", "one", "3", "three", "0", "none"],
+      "hint": [
+        "Read carefully.",
+        "Who took them? YOU did.",
+        "The number you physically removed into your possession."
+      ],
+      "explanation": "You took away two apples."
+    },
+    {
+      "id": 22,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "The Cabin Murder",
+      "questionType": "multipleChoice",
+      "question": "A dead body was found in a cabin. The wife said she was reading. The chef said he was cooking. The gardener said he was planting flowers. The children said they were at school. Who is suspicious?",
+      "options": ["The wife", "The chef", "The gardener", "The children"],
+      "correctAnswer": "The children",
+      "knownWrongAnswers": ["The wife", "The chef", "The gardener"],
+      "hint": [
+        "Think about the location.",
+        "Cabins are deep in woods; where shouldn't kids be?",
+        "The group claiming to be at 'school'."
+      ],
+      "explanation": "A remote cabin would not have a nearby school."
+    },
+    {
+      "id": 23,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Powers of Two",
+      "questionType": "textInput",
+      "question": "1, 2, 4, 8, 16, ?",
+      "correctAnswer": "32",
+      "knownWrongAnswers": ["24", "30", "64"],
+      "hint": [
+        "The numbers grow quickly.",
+        "Double sixteen.",
+        "Starts with 'three' and ends with 'two'."
+      ],
+      "explanation": "Each number is multiplied by two."
+    },
+    {
+      "id": 24,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Headless Neck",
+      "questionType": "textInput",
+      "question": "What has a neck but no head?",
+      "correctAnswer": "Bottle",
+      "knownWrongAnswers": ["shirt", "giraffe", "snake", "guitar"],
+      "hint": [
+        "It's an object.",
+        "Holds liquids like water or soda.",
+        "Starts with 'B' and ends with 'e'."
+      ],
+      "explanation": "A bottle has a neck but no head."
+    },
+    {
+      "id": 25,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "The Bearded Shaver",
+      "questionType": "textInput",
+      "question": "A man shaves several times a day but still has a beard. Why?",
+      "correctAnswer": "He is a barber",
+      "knownWrongAnswers": ["his hair grows fast", "he likes beards", "magic", "he uses a fake beard"],
+      "hint": [
+        "He shaves other people.",
+        "His profession involves scissors and razors for clients.",
+        "Starts with 'He is a b...'."
+      ],
+      "explanation": "A barber shaves customers while keeping his own beard."
+    },
+    {
+      "id": 26,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Three-Digit Squares",
+      "questionType": "textInput",
+      "question": "121, 144, 169, ?",
+      "correctAnswer": "196",
+      "knownWrongAnswers": ["180", "190", "200", "225"],
+      "hint": [
+        "Think of squares.",
+        "Sequence of squares: eleven squared, twelve squared, thirteen squared, next is fourteen squared.",
+        "Fourteen multiplied by fourteen gives one hundred ninety-something..."
+      ],
+      "explanation": "Eleven squared, twelve squared, thirteen squared, fourteen squared."
+    },
+    {
+      "id": 27,
+      "category": "geography",
+      "difficulty": "medium",
+      "title": "Guess the Country",
+      "questionType": "image",
+      "question": "riddle_images/singapour",
+      "correctAnswer": "Singapore",
+      "knownWrongAnswers": ["Bangkok", "Malaysia", "Jakarta", "Manila"],
+      "hint": [
+        "Combine the actions: singing + letter 'A' + pouring liquid.",
+        "This modern island nation is located in Southeast Asia.",
+        "It's a major global financial hub."
+      ],
+      "explanation": "Sing + 'A' + pour sounds like Sing-A-Pour (Singapore)."
+    },
+    {
+      "id": 28,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "The Poisoned Drink",
+      "questionType": "multipleChoice",
+      "question": "A man was found dead beside a cup of coffee. One suspect drank tea, one drank juice, and one drank coffee. Who is suspicious?",
+      "options": ["Tea drinker", "Juice drinker", "Coffee drinker"],
+      "correctAnswer": "Coffee drinker",
+      "knownWrongAnswers": ["Tea drinker", "Juice drinker"],
+      "hint": [
+        "Look at the clue near the body.",
+        "Match the beverage left at the crime scene to the suspect.",
+        "The person drinking 'Coffee'."
+      ],
+      "explanation": "The poisoned drink was likely the coffee."
+    },
+    {
+      "id": 29,
+      "category": "geography",
+      "difficulty": "medium",
+      "title": "Before Everest",
+      "questionType": "textInput",
+      "question": "Before Mount Everest was discovered, what was the highest mountain in the world?",
+      "correctAnswer": "Mount Everest",
+      "knownWrongAnswers": ["K2", "Kilimanjaro", "Mount Fuji", "none"],
+      "hint": [
+        "Discovery doesn't change height.",
+        "It existed even before humans found it.",
+        "It's the exact same name as the mountain in the question."
+      ],
+      "explanation": "Everest was still the tallest before discovery."
+    },
+    {
+      "id": 30,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "Counting by Tens",
+      "questionType": "textInput",
+      "question": "10, 20, 30, 40, ?",
+      "correctAnswer": "50",
+      "knownWrongAnswers": ["45", "41", "60"],
+      "hint": [
+        "Simple addition.",
+        "Add ten to forty.",
+        "Starts with 'five' and ends with 'zero'."
+      ],
+      "explanation": "Each number increases by ten."
+    },
+    {
+      "id": 31,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Clapless Hands",
+      "questionType": "textInput",
+      "question": "What has hands but cannot clap?",
+      "correctAnswer": "Clock",
+      "knownWrongAnswers": ["statue", "person", "glove", "robot"],
+      "hint": [
+        "You check it often.",
+        "Tells you the time on the wall.",
+        "Starts with 'C' and ends with 'k'."
+      ],
+      "explanation": "A clock has hands but cannot clap."
+    },
+    {
+      "id": 32,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "The Hanging Puddle",
+      "questionType": "multipleChoice",
+      "question": "A man was found frozen to death. Nearby were a puddle of water and a rope hanging from the ceiling. What happened?",
+      "options": ["The heater exploded", "He stood on ice", "Someone poured water", "The roof leaked"],
+      "correctAnswer": "He stood on ice",
+      "knownWrongAnswers": ["The heater exploded", "Someone poured water", "The roof leaked"],
+      "hint": [
+        "What disappears after melting?",
+        "How did he reach the rope to hang himself if the floor was flat?",
+        "He stood on a block of 'ice'."
+      ],
+      "explanation": "He stood on a block of ice that later melted."
+    },
+    {
+      "id": 33,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "Moses' Ark",
+      "questionType": "textInput",
+      "question": "How many animals of each species did Moses take on the ark?",
+      "correctAnswer": "None",
+      "knownWrongAnswers": ["2", "two", "all of them", "7", "seven"],
+      "hint": [
+        "Wrong person.",
+        "Who built the ark instead?",
+        "Starts with 'N' (No-one / Noah didn't, Moses had nothing to do with it)."
+      ],
+      "explanation": "Noah took animals on the ark, not Moses."
+    },
+    {
+      "id": 34,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Consecutive Multipliers",
+      "questionType": "textInput",
+      "question": "2, 6, 12, 20, 30, ?",
+      "correctAnswer": "42",
+      "knownWrongAnswers": ["36", "40", "48"],
+      "hint": [
+        "Look at multiplication patterns.",
+        "one x two = two, two x three = six, three x four = twelve, four x five = twenty, five x six = thirty...",
+        "Next is six multiplied by seven."
+      ],
+      "explanation": "one x two, two x three, three x four, four x five, five x six, six x seven."
+    },
+    {
+      "id": 35,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Letters of Time",
+      "questionType": "textInput",
+      "question": "What comes once in a minute, twice in a moment, and never in a thousand years?",
+      "correctAnswer": "The letter M",
+      "knownWrongAnswers": ["time", "second", "letter e", "letter t"],
+      "hint": [
+        "Think about spelling.",
+        "Count the occurrences of a specific alphabet letter in the words: 'MiNute', 'MoMent'.",
+        "It is literally 'The letter M'."
+      ],
+      "explanation": "The letter M appears in those words that number of times."
+    },
+    {
+      "id": 36,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "The Too-Smart Caller",
+      "questionType": "multipleChoice",
+      "question": "A woman called the police and said her husband was murdered. When police arrived, they arrested her immediately. Why?",
+      "options": ["She was crying", "She knew where the body was", "She lied about the location", "She answered too quickly"],
+      "correctAnswer": "She knew where the body was",
+      "knownWrongAnswers": ["She was crying", "She lied about the location", "She answered too quickly"],
+      "hint": [
+        "The police never told her where the murder happened.",
+        "How could she give away guilt instantly?",
+        "By knowing details before officers arrived ('She knew where the body was')."
+      ],
+      "explanation": "She revealed knowledge only the killer would know."
+    },
+    {
+      "id": 37,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Doubling Up",
+      "questionType": "textInput",
+      "question": "3, 6, 12, 24, ?",
+      "correctAnswer": "48",
+      "knownWrongAnswers": ["36", "40", "50"],
+      "hint": [
+        "The numbers double.",
+        "Multiply twenty-four by two.",
+        "Starts with 'four' and ends with 'eight'."
+      ],
+      "explanation": "Each number is multiplied by two."
+    },
+    {
+      "id": 38,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "The Blind Eye",
+      "questionType": "textInput",
+      "question": "What has one eye but cannot see?",
+      "correctAnswer": "Needle",
+      "knownWrongAnswers": ["cyclops", "pirate", "storm", "hurricane"],
+      "hint": [
+        "Used for sewing.",
+        "Thread passes through its eye.",
+        "Starts with 'N' and ends with 'e'."
+      ],
+      "explanation": "A needle has an eye but cannot see."
+    },
+    {
+      "id": 39,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "The Surviving Sheep",
+      "questionType": "textInput",
+      "question": "A farmer has 17 sheep. All but 9 die. How many are left?",
+      "correctAnswer": "9",
+      "knownWrongAnswers": ["8", "eight", "17", "0", "zero"],
+      "hint": [
+        "Read carefully.",
+        "'All but nine die' means those nine survived.",
+        "The remaining number is explicitly stated in the phrasing: nine."
+      ],
+      "explanation": "All except nine died."
+    },
+    {
+      "id": 40,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "Albatross Soup",
+      "questionType": "multipleChoice",
+      "question": "A man entered a restaurant, ordered albatross soup, took one bite, then killed himself. Why?",
+      "options": ["The soup was poisoned", "He hated albatross", "He realized he had eaten human flesh before", "He lost money"],
+      "correctAnswer": "He realized he had eaten human flesh before",
+      "knownWrongAnswers": ["The soup was poisoned", "He hated albatross", "He lost money"],
+      "hint": [
+        "Think survival situation.",
+        "Classic lateral thinking puzzle: what does real albatross meat taste like compared to what he ate on an island?",
+        "He realized he ate 'human flesh'."
+      ],
+      "explanation": "He had once been told he ate albatross during survival, but realized it was actually human flesh."
+    },
+    {
+      "id": 41,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "Multiples of Seven",
+      "questionType": "textInput",
+      "question": "7, 14, 21, ?",
+      "correctAnswer": "28",
+      "knownWrongAnswers": ["27", "29", "35"],
+      "hint": [
+        "Add the same number.",
+        "Add seven to twenty-one.",
+        "Starts with 'two' and ends with 'eight'."
+      ],
+      "explanation": "Each number increases by seven."
+    },
+    {
+      "id": 42,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "The Fragile Thing",
+      "questionType": "textInput",
+      "question": "What is so fragile that saying its name breaks it?",
+      "correctAnswer": "Silence",
+      "knownWrongAnswers": ["glass", "ice", "secret", "promise", "heart"],
+      "hint": [
+        "You destroy it by speaking.",
+        "The absence of sound.",
+        "Starts with 'S' and ends with 'e'."
+      ],
+      "explanation": "Speaking breaks silence."
+    },
+    {
+      "id": 43,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "The Ladder Fall",
+      "questionType": "textInput",
+      "question": "A girl fell off a 20-foot ladder but wasn't hurt. Why?",
+      "correctAnswer": "She fell from the bottom step",
+      "knownWrongAnswers": ["she wore a helmet", "magic", "she landed on a mat", "she didn't fall far"],
+      "hint": [
+        "Think about where she fell from.",
+        "Height above ground level matters.",
+        "She was right at the 'bottom step'."
+      ],
+      "explanation": "She wasn't high up on the ladder."
+    },
+    {
+      "id": 44,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Triangular Numbers",
+      "questionType": "textInput",
+      "question": "1, 3, 6, 10, 15, ?",
+      "correctAnswer": "21",
+      "knownWrongAnswers": ["18", "20", "25"],
+      "hint": [
+        "Increasing gaps.",
+        "Add +two, +three, +four, +five, then +six to fifteen.",
+        "Starts with 'two' and ends with 'one'."
+      ],
+      "explanation": "The sequence adds +two, +three, +four, +five, +six."
+    },
+    {
+      "id": 45,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "The Photographer",
+      "questionType": "multipleChoice",
+      "question": "A woman shot her husband, held him underwater for 5 minutes, then hung him. Later they enjoyed dinner together. How is this possible?",
+      "options": ["It was a dream", "He survived", "She was a photographer", "They were actors"],
+      "correctAnswer": "She was a photographer",
+      "knownWrongAnswers": ["It was a dream", "He survived", "They were actors"],
+      "hint": [
+        "Different meanings.",
+        "Think darkroom film development processes.",
+        "She was a 'photographer'."
+      ],
+      "explanation": "She shot a photograph, developed it underwater, and hung the picture."
+    },
+    {
+      "id": 46,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Toothless Bite",
+      "questionType": "textInput",
+      "question": "What has many teeth but cannot bite?",
+      "correctAnswer": "Comb",
+      "knownWrongAnswers": ["zipper", "saw", "gear", "shark"],
+      "hint": [
+        "Used for hair.",
+        "Grooming tool with rows of fine prongs.",
+        "Starts with 'C' and ends with 'b'."
+      ],
+      "explanation": "A comb has teeth but cannot bite."
+    },
+    {
+      "id": 47,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Countdown",
+      "questionType": "textInput",
+      "question": "100, 90, 80, ?",
+      "correctAnswer": "70",
+      "knownWrongAnswers": ["75", "60", "85"],
+      "hint": [
+        "Subtract consistently.",
+        "Decrease by ten from eighty.",
+        "Starts with 'seven' and ends with 'zero'."
+      ],
+      "explanation": "Each number decreases by ten."
+    },
+    {
+      "id": 48,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "The Fishing Trip",
+      "questionType": "textInput",
+      "question": "Two fathers and two sons went fishing and caught 3 fish. Each person got one fish. How?",
+      "correctAnswer": "There were 3 people",
+      "knownWrongAnswers": ["4 people", "four people", "they shared", "one fish was split"],
+      "hint": [
+        "Some people fit both roles.",
+        "Think of family generations: Grandfather, Father, Son.",
+        "Total individual count is 'three people'."
+      ],
+      "explanation": "There was a grandfather, father, and son."
+    },
+    {
+      "id": 49,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "The Late Lunch",
+      "questionType": "multipleChoice",
+      "question": "A banker was found dead in his office. The suspects were his secretary, accountant, and business partner. The secretary said she was answering emails. The accountant said he was checking numbers. The partner said he was at lunch at 9 PM. Who is lying?",
+      "options": ["Secretary", "Accountant", "Business partner"],
+      "correctAnswer": "Business partner",
+      "knownWrongAnswers": ["Secretary", "Accountant"],
+      "hint": [
+        "Look at the time.",
+        "What meal time does nine PM represent?",
+        "The 'Business partner' claiming lunch at night."
+      ],
+      "explanation": "Lunch at nine PM makes no sense."
+    },
+    {
+      "id": 50,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "Useful Break",
+      "questionType": "textInput",
+      "question": "What has to be broken before you can use it?",
+      "correctAnswer": "Egg",
+      "knownWrongAnswers": ["coconut", "glass", "promise", "glowstick", "code"],
+      "hint": [
+        "Breakfast item.",
+        "Cooked sunny-side up or scrambled.",
+        "Starts with 'E' and ends with 'g'."
+      ],
+      "explanation": "An egg must be broken before cooking or eating."
+    },
+    {
+      "id": 51,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Fibonacci Sequence",
+      "questionType": "textInput",
+      "question": "1, 1, 2, 3, 5, 8, ?",
+      "correctAnswer": "13",
+      "knownWrongAnswers": ["10", "11", "12", "14"],
+      "hint": [
+        "Add previous numbers.",
+        "Sum of five and eight.",
+        "Starts with 'one' and ends with 'three'."
+      ],
+      "explanation": "This is the Fibonacci sequence."
+    },
+    {
+      "id": 52,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Your Possession",
+      "questionType": "textInput",
+      "question": "What belongs to you but is used more by other people?",
+      "correctAnswer": "Your name",
+      "knownWrongAnswers": ["money", "car", "phone", "house"],
+      "hint": [
+        "People say it often.",
+        "What people call you when addressing you.",
+        "Starts with 'Y' and ends with 'e'."
+      ],
+      "explanation": "Other people use your name more than you do."
+    }
+  ]
+}

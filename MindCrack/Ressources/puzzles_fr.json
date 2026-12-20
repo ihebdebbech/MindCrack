@@ -1,0 +1,846 @@
+{
+  "puzzles": [
+    {
+      "id": 1,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "Le crash d'avion",
+      "questionType": "textInput",
+      "question": "Un avion s'écrase à la frontière entre la France et l'Allemagne. Où enterre-t-on les survivants ?",
+      "correctAnswer": "Nulle part",
+      "knownWrongAnswers": ["En France", "En Allemagne", "À la frontière", "N'importe où", "Dans un cimetière", "Ils sont morts"],
+      "hint": [
+        "Concentrez-vous sur le mot survivants.",
+        "Que fait-on pour des personnes qui ont survécu à un accident ?",
+        "Commence par 'N' et signifie 'aucun endroit'."
+      ],
+      "explanation": "Les survivants sont vivants, on ne les enterre donc pas."
+    },
+    {
+      "id": 2,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Carrés parfaits",
+      "questionType": "textInput",
+      "question": "1, 4, 9, 16, ?",
+      "correctAnswer": "25",
+      "knownWrongAnswers": ["20", "21", "23", "32"],
+      "hint": [
+        "Pensez aux carrés.",
+        "Multipliez chaque entier par lui-même : 1x1, 2x2, 3x3, 4x4, puis 5x5.",
+        "C'est cinq au carré, un nombre entre 20 et 30."
+      ],
+      "explanation": "Ce sont les nombres carrés."
+    },
+    {
+      "id": 3,
+      "category": "geography",
+      "difficulty": "easy",
+      "title": "Devine le pays",
+      "questionType": "image",
+      "question": "riddle_images/brazil",
+      "correctAnswer": "Brésil",
+      "knownWrongAnswers": ["Bolivie", "Argentine", "Équateur", "Chili"],
+      "hint": [
+        "Décomposez les indices visuels : sous-vêtement + lettre 'Z' + personne malade.",
+        "Ce pays animé se trouve en Amérique du Sud.",
+        "Il est célèbre pour le football et le carnaval."
+      ],
+      "explanation": "Un 'bra' + 'Z' + 'ill' (malade en anglais) évoque Brazil / Brésil."
+    },
+    {
+      "id": 4,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "Meurtre du dimanche matin",
+      "questionType": "multipleChoice",
+      "question": "Un homme a été assassiné un dimanche matin. Sa femme a dit qu'elle dormait. Le chef a dit qu'il préparait le petit-déjeuner. Le jardinier a dit qu'il plantait des tomates. La femme de ménage a dit qu'elle relevait le courrier. Qui ment ?",
+      "options": ["La femme", "Le chef", "Le jardinier", "La femme de ménage"],
+      "correctAnswer": "La femme de ménage",
+      "knownWrongAnswers": ["La femme", "Le chef", "Le jardinier"],
+      "hint": [
+        "Faites attention au jour de la semaine.",
+        "Y a-t-il une tournée postale classique ce jour-là ?",
+        "Celle qui parle du 'courrier'."
+      ],
+      "explanation": "Il n'y a pas de distribution ordinaire du courrier le dimanche."
+    },
+    {
+      "id": 5,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Sans serrure",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui a des touches mais ne peut ouvrir aucune serrure ?",
+      "correctAnswer": "Piano",
+      "knownWrongAnswers": ["porte-clés", "serrurier", "porte", "clé de voiture", "clé de maison"],
+      "hint": [
+        "C'est un instrument de musique.",
+        "On joue des mélodies dessus.",
+        "Commence par 'P' et finit par 'o'."
+      ],
+      "explanation": "Un piano a des touches mais n'ouvre pas de serrure."
+    },
+    {
+      "id": 6,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Suite visuelle",
+      "questionType": "textInput",
+      "question": "1, 11, 21, 1211, 111221, ?",
+      "correctAnswer": "312211",
+      "knownWrongAnswers": ["1111221", "121121", "211221", "311221"],
+      "hint": [
+        "Décrivez ce que vous voyez.",
+        "Lisez à voix haute le nombre précédent en comptant les chiffres identiques groupés.",
+        "111221 se lit : trois '1', deux '2', un '1' -> 312211."
+      ],
+      "explanation": "C'est la suite « qui regarde et dit » (look-and-say)."
+    },
+    {
+      "id": 7,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "De deux en deux",
+      "questionType": "textInput",
+      "question": "2, 4, 6, 8, ?",
+      "correctAnswer": "10",
+      "knownWrongAnswers": ["9", "11", "12"],
+      "hint": [
+        "Ajoutez toujours le même écart.",
+        "Comptez de deux en deux après huit.",
+        "Un nombre à deux chiffres commençant par 1."
+      ],
+      "explanation": "Chaque nombre augmente de deux."
+    },
+    {
+      "id": 8,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "Meurtre à minuit",
+      "questionType": "multipleChoice",
+      "question": "Un millionnaire a été assassiné à minuit. Le cuisinier a dit qu'il préparait le petit-déjeuner. Le jardinier a dit qu'il plantait des graines. La femme de ménage a dit qu'elle pliait du linge. Qui est suspect ?",
+      "options": ["Le cuisinier", "Le jardinier", "La femme de ménage"],
+      "correctAnswer": "Le cuisinier",
+      "knownWrongAnswers": ["Le jardinier", "La femme de ménage"],
+      "hint": [
+        "Faites attention à l'heure.",
+        "Qui fait une activité prévue pour le matin en pleine nuit à minuit ?",
+        "Celui qui s'occupe des repas."
+      ],
+      "explanation": "Préparer le petit-déjeuner à minuit est suspect."
+    },
+    {
+      "id": 9,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "La course à pied",
+      "questionType": "textInput",
+      "question": "Si vous doublez la personne en 2e position pendant une course, à quelle place vous trouvez-vous ?",
+      "correctAnswer": "2e",
+      "knownWrongAnswers": ["1er", "premier", "3e", "troisième", "dernier"],
+      "hint": [
+        "Vous prenez sa place.",
+        "Si vous dépassez le deuxième, vous occupez désormais son rang.",
+        "La réponse est 'deuxième' (ou 2e)."
+      ],
+      "explanation": "En doublant le deuxième, vous prenez la deuxième place."
+    },
+    {
+      "id": 10,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Toujours plus mouillé",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui devient de plus en plus mouillé en séchant les choses ?",
+      "correctAnswer": "Serviette",
+      "knownWrongAnswers": ["éponge", "eau", "soleil", "vêtements", "pluie"],
+      "hint": [
+        "On l'utilise après la douche.",
+        "Elle absorbe l'humidité.",
+        "Commence par 'S' et finit par 'e'."
+      ],
+      "explanation": "Une serviette se mouille à mesure qu'elle sèche."
+    },
+    {
+      "id": 11,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "Premières lettres",
+      "questionType": "textInput",
+      "question": "u, d, t, q, c, s, s, h, ?",
+      "correctAnswer": "n",
+      "knownWrongAnswers": ["d", "s", "h", "u", "c"],
+      "hint": [
+        "Pensez à l'orthographe des nombres en français.",
+        "Un, Deux, Trois, Quatre, Cinq, Six, Sept, Huit...",
+        "La première lettre de 'Neuf'."
+      ],
+      "explanation": "Ce sont les initiales des nombres : Un, Deux, Trois, Quatre, Cinq, Six, Sept, Huit, Neuf."
+    },
+    {
+      "id": 12,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "Le piège du calendrier",
+      "questionType": "textInput",
+      "question": "Combien de mois ont 28 jours ?",
+      "correctAnswer": "12",
+      "knownWrongAnswers": ["1", "un", "Février", "février", "0", "aucun"],
+      "hint": [
+        "Pas seulement février.",
+        "Tous les mois passent-ils par le 28e jour ?",
+        "Tous ! C'est le nombre total de mois dans une année."
+      ],
+      "explanation": "Tous les mois de l'année comportent au moins 28 jours."
+    },
+    {
+      "id": 13,
+      "category": "geography",
+      "difficulty": "hard",
+      "title": "Devine le pays",
+      "questionType": "image",
+      "question": "riddle_images/libya",
+      "correctAnswer": "Libye",
+      "knownWrongAnswers": ["Égypte", "Algérie", "Tunisie", "Maroc"],
+      "hint": [
+        "Associez l'indice visuel d'une lèvre à un acquiescement ('yeah').",
+        "Ce pays se situe en Afrique du Nord.",
+        "Il borde la mer Méditerranée."
+      ],
+      "explanation": "Lip + yeah (Libye) est un jeu de mots phonétique sur le nom du pays."
+    },
+    {
+      "id": 14,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Nombres premiers",
+      "questionType": "textInput",
+      "question": "2, 3, 5, 7, ?",
+      "correctAnswer": "11",
+      "knownWrongAnswers": ["8", "9", "10"],
+      "hint": [
+        "Ce sont des nombres premiers.",
+        "Quel est le nombre premier suivant après 7 ?",
+        "Un nombre à deux chiffres composé de deux 1."
+      ],
+      "explanation": "La suite liste les nombres premiers."
+    },
+    {
+      "id": 15,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "L'arme fondue",
+      "questionType": "multipleChoice",
+      "question": "Une femme a été retrouvée inconsciente dans son bureau. Le sol était mouillé et il y avait des glaçons à proximité. Que s'est-il probablement passé ?",
+      "options": ["La climatisation a fui", "Quelqu'un a glissé avec de la glace", "Une sculpture de glace a fondu", "Une boisson a été renversée"],
+      "correctAnswer": "Une sculpture de glace a fondu",
+      "knownWrongAnswers": ["La climatisation a fui", "Quelqu'un a glissé avec de la glace", "Une boisson a été renversée"],
+      "hint": [
+        "Pensez à ce qui disparaît avec le temps.",
+        "De la glace qui fond dans une pièce.",
+        "L'option mentionnant une 'sculpture de glace'."
+      ],
+      "explanation": "L'arme contondante ou tranchante en glace a fondu, ne laissant que de l'eau."
+    },
+    {
+      "id": 16,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Grandir en perdant",
+      "questionType": "textInput",
+      "question": "Plus on m'enlève de matière, plus je deviens grand. Qui suis-je ?",
+      "correctAnswer": "Trou",
+      "knownWrongAnswers": ["ballon", "ombre", "silence", "âge", "temps"],
+      "hint": [
+        "Pensez à quelque chose de concret.",
+        "Creuser la terre en forme un.",
+        "Commence par 'T' et finit par 'u'."
+      ],
+      "explanation": "Plus on retire de matière, plus le trou s'agrandit."
+    },
+    {
+      "id": 17,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "De cinq en cinq",
+      "questionType": "textInput",
+      "question": "5, 10, 15, 20, ?",
+      "correctAnswer": "25",
+      "knownWrongAnswers": ["21", "24", "30"],
+      "hint": [
+        "Addition constante.",
+        "Ajoutez cinq à vingt.",
+        "Le résultat vaut cinq fois cinq."
+      ],
+      "explanation": "Chaque nombre augmente de cinq."
+    },
+    {
+      "id": 18,
+      "category": "geography",
+      "difficulty": "hard",
+      "title": "Le voyageur du coin",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui peut faire le tour du monde tout en restant dans son coin ?",
+      "correctAnswer": "Timbre",
+      "knownWrongAnswers": ["boussole", "carte", "globe", "avion", "bateau"],
+      "hint": [
+        "Pensez au courrier.",
+        "On le colle dans le coin supérieur droit d'une enveloppe.",
+        "Commence par 'T' et finit par 'e'."
+      ],
+      "explanation": "Un timbre reste dans le coin d'une lettre qui voyage."
+    },
+    {
+      "id": 19,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Chats et souris",
+      "questionType": "textInput",
+      "question": "Si 3 chats attrapent 3 souris en 3 minutes, combien de temps faut-il à 100 chats pour attraper 100 souris ?",
+      "correctAnswer": "3 minutes",
+      "knownWrongAnswers": ["100 minutes", "100", "300 minutes", "1 minute"],
+      "hint": [
+        "Chaque chat attrape une souris.",
+        "Le rythme change-t-il si l'on multiplie chats et souris dans la même proportion ?",
+        "La durée reste la même : trois minutes."
+      ],
+      "explanation": "Chaque chat met 3 minutes pour attraper une souris."
+    },
+    {
+      "id": 20,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Division par trois",
+      "questionType": "textInput",
+      "question": "9, 3, 1, 1/3, ?",
+      "correctAnswer": "1/9",
+      "knownWrongAnswers": ["1/6", "0", "1/3", "3"],
+      "hint": [
+        "Divisez à chaque étape.",
+        "Que vaut un tiers divisé par trois ?",
+        "Une fraction avec 9 au dénominateur."
+      ],
+      "explanation": "Chaque terme est divisé par 3."
+    },
+    {
+      "id": 21,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "Prendre des pommes",
+      "questionType": "textInput",
+      "question": "Vous avez 3 pommes. Vous en prenez 2. Combien de pommes avez-vous ?",
+      "correctAnswer": "2",
+      "knownWrongAnswers": ["1", "une", "3", "trois", "0", "aucune"],
+      "hint": [
+        "Lisez attentivement.",
+        "Qui a pris ces pommes ? C'est VOUS.",
+        "Vous avez pris deux pommes pour vous."
+      ],
+      "explanation": "Puisque vous les avez prises, vous avez 2 pommes."
+    },
+    {
+      "id": 22,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "Meurtre dans le chalet",
+      "questionType": "multipleChoice",
+      "question": "Un corps a été retrouvé dans un chalet. La femme a dit qu'elle lisait. Le chef a dit qu'il cuisinait. Le jardinier a dit qu'il plantait des fleurs. Les enfants ont dit qu'ils étaient à l'école. Qui est suspect ?",
+      "options": ["La femme", "Le chef", "Le jardinier", "Les enfants"],
+      "correctAnswer": "Les enfants",
+      "knownWrongAnswers": ["La femme", "Le chef", "Le jardinier"],
+      "hint": [
+        "Pensez au lieu.",
+        "Où prétendent se trouver ceux qui mentent ?",
+        "L'option évoquant 'l'école'."
+      ],
+      "explanation": "Un chalet isolé ne se trouve pas à côté d'une école."
+    },
+    {
+      "id": 23,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Puissances de deux",
+      "questionType": "textInput",
+      "question": "1, 2, 4, 8, 16, ?",
+      "correctAnswer": "32",
+      "knownWrongAnswers": ["24", "30", "64"],
+      "hint": [
+        "Les nombres doublent à chaque fois.",
+        "Multipliez seize par deux.",
+        "Le résultat vaut 32."
+      ],
+      "explanation": "Chaque nombre est multiplié par deux."
+    },
+    {
+      "id": 24,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Un cou sans tête",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui a un cou mais pas de tête ?",
+      "correctAnswer": "Bouteille",
+      "knownWrongAnswers": ["chemise", "girafe", "serpent", "guitare"],
+      "hint": [
+        "C'est un objet courant.",
+        "On y met de l'eau ou du soda.",
+        "Commence par 'B' et finit par 'e'."
+      ],
+      "explanation": "Une bouteille a un goulot (cou) mais pas de tête."
+    },
+    {
+      "id": 25,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "Le barbu qui rase",
+      "questionType": "textInput",
+      "question": "Un homme rase plusieurs fois par jour mais garde sa barbe. Pourquoi ?",
+      "correctAnswer": "C'est un barbier",
+      "knownWrongAnswers": ["ses poils poussent vite", "il aime la barbe", "magie", "fausse barbe"],
+      "hint": [
+        "Il rase d'autres personnes.",
+        "C'est son métier.",
+        "Il est 'barbier'."
+      ],
+      "explanation": "Un barbier rase ses clients, pas lui-même."
+    },
+    {
+      "id": 26,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Carrés à trois chiffres",
+      "questionType": "textInput",
+      "question": "121, 144, 169, ?",
+      "correctAnswer": "196",
+      "knownWrongAnswers": ["180", "190", "200", "225"],
+      "hint": [
+        "Pensez aux carrés.",
+        "11² = 121, 12² = 144, 13² = 169 ; le suivant est 14².",
+        "14 × 14 donne 196."
+      ],
+      "explanation": "Ce sont les carrés de 11, 12, 13 et 14."
+    },
+    {
+      "id": 27,
+      "category": "geography",
+      "difficulty": "medium",
+      "title": "Devine le pays",
+      "questionType": "image",
+      "question": "riddle_images/singapour",
+      "correctAnswer": "Singapour",
+      "knownWrongAnswers": ["Bangkok", "Malaisie", "Jakarta", "Manille"],
+      "hint": [
+        "Combinez les indices : chanter ('sing') + 'A' + verser ('pour').",
+        "Cette cité-État se situe en Asie du Sud-Est.",
+        "C'est une grande place financière."
+      ],
+      "explanation": "Sing + a + pour forme phonétiquement Singapour."
+    },
+    {
+      "id": 28,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "La boisson empoisonnée",
+      "questionType": "multipleChoice",
+      "question": "Un homme a été retrouvé mort près d'une tasse de café. Un suspect buvait du thé, un autre du jus, et le troisième du café. Qui est suspect ?",
+      "options": ["Celui qui boit du thé", "Celui qui boit du jus", "Celui qui boit du café"],
+      "correctAnswer": "Celui qui boit du café",
+      "knownWrongAnswers": ["Celui qui boit du thé", "Celui qui boit du jus"],
+      "hint": [
+        "Regardez l'indice près du corps.",
+        "Associez la boisson présente sur place au suspect.",
+        "C'est celui qui boit du 'café'."
+      ],
+      "explanation": "La tasse de café près du corps désigne le buveur de café."
+    },
+    {
+      "id": 29,
+      "category": "geography",
+      "difficulty": "medium",
+      "title": "Avant l'Everest",
+      "questionType": "textInput",
+      "question": "Avant que le mont Everest ne soit découvert, quelle était la plus haute montagne du monde ?",
+      "correctAnswer": "Mont Everest",
+      "knownWrongAnswers": ["K2", "Kilimandjaro", "Mont Fuji", "aucune"],
+      "hint": [
+        "La découverte ne change pas l'altitude.",
+        "Elle existait déjà avant d'être découverte.",
+        "C'est le même nom que dans la question."
+      ],
+      "explanation": "Le mont Everest était déjà la plus haute montagne avant sa découverte."
+    },
+    {
+      "id": 30,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "De dix en dix",
+      "questionType": "textInput",
+      "question": "10, 20, 30, 40, ?",
+      "correctAnswer": "50",
+      "knownWrongAnswers": ["45", "41", "60"],
+      "hint": [
+        "Addition simple.",
+        "Ajoutez dix à quarante.",
+        "Commence par 5 et finit par 0."
+      ],
+      "explanation": "Chaque nombre augmente de dix."
+    },
+    {
+      "id": 31,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Des aiguilles qui n'applaudissent pas",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui a des aiguilles mais ne peut pas coudre ni applaudir ?",
+      "correctAnswer": "Horloge",
+      "knownWrongAnswers": ["statue", "personne", "gant", "robot"],
+      "hint": [
+        "Vous la regardez pour connaître l'heure.",
+        "Souvent accrochée au mur ou portée au poignet.",
+        "Commence par 'H' et finit par 'e'."
+      ],
+      "explanation": "Une horloge (ou une montre) a des aiguilles mais pas de mains."
+    },
+    {
+      "id": 32,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "La flaque sous la corde",
+      "questionType": "multipleChoice",
+      "question": "Un homme a été retrouvé pendu dans une pièce vide avec une flaque d'eau sous ses pieds. Que s'est-il passé ?",
+      "options": ["Le chauffage a explosé", "Il était monté sur un bloc de glace", "Quelqu'un a versé de l'eau", "Le toit fuyait"],
+      "correctAnswer": "Il était monté sur un bloc de glace",
+      "knownWrongAnswers": ["Le chauffage a explosé", "Quelqu'un a versé de l'eau", "Le toit fuyait"],
+      "hint": [
+        "Qu'est-ce qui disparaît en fondant ?",
+        "Comment a-t-il pu atteindre la corde avant que le support ne disparaisse ?",
+        "Il était debout sur de la 'glace'."
+      ],
+      "explanation": "Il était monté sur un bloc de glace qui a ensuite fondu."
+    },
+    {
+      "id": 33,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "L'arche de Moïse",
+      "questionType": "textInput",
+      "question": "Combien d'animaux de chaque espèce Moïse a-t-il fait monter sur l'arche ?",
+      "correctAnswer": "Aucun",
+      "knownWrongAnswers": ["2", "deux", "tous", "7", "sept"],
+      "hint": [
+        "Erreur de personnage.",
+        "Qui a construit l'arche dans l'histoire ?",
+        "C'est Noé, pas Moïse : la réponse est 'Aucun'."
+      ],
+      "explanation": "C'est Noé qui a embarqué les animaux sur l'arche, pas Moïse."
+    },
+    {
+      "id": 34,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Produits consécutifs",
+      "questionType": "textInput",
+      "question": "2, 6, 12, 20, 30, ?",
+      "correctAnswer": "42",
+      "knownWrongAnswers": ["36", "40", "48"],
+      "hint": [
+        "Observez les multiplications successives.",
+        "1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30...",
+        "Le suivant est 6 × 7."
+      ],
+      "explanation": "Chaque terme vaut n × (n + 1) : 6 × 7 = 42."
+    },
+    {
+      "id": 35,
+      "category": "wordplay",
+      "difficulty": "easy",
+      "title": "Lettres du temps",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui apparaît une fois dans une « minute », deux fois dans un « moment » et jamais dans un « siècle » ?",
+      "correctAnswer": "La lettre M",
+      "knownWrongAnswers": ["temps", "seconde", "lettre e", "lettre t"],
+      "hint": [
+        "Regardez l'orthographe des mots.",
+        "Comptez une lettre précise dans 'MiNuTe' et 'MoMeNT'.",
+        "C'est la lettre 'M'."
+      ],
+      "explanation": "La lettre M apparaît une fois dans « minute », deux fois dans « moment » et zéro dans « siècle »."
+    },
+    {
+      "id": 36,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "L'appel trop précis",
+      "questionType": "multipleChoice",
+      "question": "Une femme a appelé la police pour dire que son mari avait été assassiné. À leur arrivée, les policiers l'ont arrêtée immédiatement. Pourquoi ?",
+      "options": ["Elle pleurait", "Elle connaissait des détails que seul le coupable pouvait savoir", "Elle s'était trompée d'adresse", "Elle a répondu trop vite"],
+      "correctAnswer": "Elle connaissait des détails que seul le coupable pouvait savoir",
+      "knownWrongAnswers": ["Elle pleurait", "Elle s'était trompée d'adresse", "Elle a répondu trop vite"],
+      "hint": [
+        "La police ne lui avait rien révélé.",
+        "Comment s'est-elle trahie dès l'appel ?",
+        "Elle savait des choses qu'elle ne pouvait pas savoir."
+      ],
+      "explanation": "Elle a donné des informations connues uniquement de l'auteur du crime."
+    },
+    {
+      "id": 37,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "On double",
+      "questionType": "textInput",
+      "question": "3, 6, 12, 24, ?",
+      "correctAnswer": "48",
+      "knownWrongAnswers": ["36", "40", "50"],
+      "hint": [
+        "Chaque nombre est multiplié par deux.",
+        "Doublez vingt-quatre.",
+        "Le résultat est 48."
+      ],
+      "explanation": "Chaque nombre est multiplié par deux."
+    },
+    {
+      "id": 38,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "Un seul œil",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui a un œil mais ne peut pas voir ?",
+      "correctAnswer": "Aiguille",
+      "knownWrongAnswers": ["cyclope", "pirate", "tempête", "ouragan"],
+      "hint": [
+        "On s'en sert pour coudre.",
+        "Le fil passe dans son chas (son œil).",
+        "Commence par 'A' et finit par 'e'."
+      ],
+      "explanation": "Une aiguille a un œil (le chas) mais ne voit pas."
+    },
+    {
+      "id": 39,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "Les moutons restants",
+      "questionType": "textInput",
+      "question": "Un fermier a 17 moutons. Tous meurent sauf 9. Combien en reste-t-il ?",
+      "correctAnswer": "9",
+      "knownWrongAnswers": ["8", "huit", "17", "0", "zéro"],
+      "hint": [
+        "Lisez bien la formulation.",
+        "« Tous meurent sauf 9 » signifie que 9 ont survécu.",
+        "La réponse est directement donnée : 9."
+      ],
+      "explanation": "Tous sauf 9 sont morts, il en reste donc 9."
+    },
+    {
+      "id": 40,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "La soupe d'albatros",
+      "questionType": "multipleChoice",
+      "question": "Un homme entre dans un restaurant, commande une soupe d'albatros, en goûte une cuillerée puis se suicide. Pourquoi ?",
+      "options": ["La soupe était empoisonnée", "Il détestait l'albatros", "Il a compris qu'il avait déjà mangé de la chair humaine", "Il avait perdu tout son argent"],
+      "correctAnswer": "Il a compris qu'il avait déjà mangé de la chair humaine",
+      "knownWrongAnswers": ["La soupe était empoisonnée", "Il détestait l'albatros", "Il avait perdu tout son argent"],
+      "hint": [
+        "Pensez à une histoire de survie.",
+        "En goûtant le vrai albatros, il réalise que ce qu'on lui avait servi autrefois n'en était pas.",
+        "Il a compris qu'il avait mangé de la 'chair humaine'."
+      ],
+      "explanation": "Naufragé autrefois, on lui avait fait croire qu'il mangeait de l'albatros alors que c'était de la chair humaine."
+    },
+    {
+      "id": 41,
+      "category": "Numbers",
+      "difficulty": "easy",
+      "title": "Multiples de sept",
+      "questionType": "textInput",
+      "question": "7, 14, 21, ?",
+      "correctAnswer": "28",
+      "knownWrongAnswers": ["27", "29", "35"],
+      "hint": [
+        "Ajoutez toujours le même nombre.",
+        "Ajoutez sept à vingt et un.",
+        "Le résultat est 28."
+      ],
+      "explanation": "Chaque nombre augmente de sept."
+    },
+    {
+      "id": 42,
+      "category": "wordplay",
+      "difficulty": "hard",
+      "title": "Fragile au son",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui est si fragile que le simple fait de prononcer son nom le brise ?",
+      "correctAnswer": "Silence",
+      "knownWrongAnswers": ["verre", "glace", "secret", "promesse", "cœur"],
+      "hint": [
+        "Parler y met fin.",
+        "C'est l'absence de bruit.",
+        "Commence par 'S' et finit par 'e'."
+      ],
+      "explanation": "Prononcer le mot « silence » brise le silence."
+    },
+    {
+      "id": 43,
+      "category": "Tricks",
+      "difficulty": "medium",
+      "title": "La chute de l'échelle",
+      "questionType": "textInput",
+      "question": "Une fille tombe d'une échelle de 6 mètres mais ne se blesse pas. Pourquoi ?",
+      "correctAnswer": "Elle est tombée de la première marche",
+      "knownWrongAnswers": ["elle portait un casque", "magie", "elle est tombée sur un tapis", "elle n'est pas tombée de haut"],
+      "hint": [
+        "Pensez à la hauteur de chute.",
+        "La taille de l'échelle ne veut pas dire qu'elle était tout en haut.",
+        "Elle était tout en bas, sur la 'première marche'."
+      ],
+      "explanation": "Elle n'était pas en haut de l'échelle."
+    },
+    {
+      "id": 44,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Nombres triangulaires",
+      "questionType": "textInput",
+      "question": "1, 3, 6, 10, 15, ?",
+      "correctAnswer": "21",
+      "knownWrongAnswers": ["18", "20", "25"],
+      "hint": [
+        "L'écart augmente à chaque étape.",
+        "Ajoutez +2, +3, +4, +5, puis +6 à 15.",
+        "15 + 6 donne 21."
+      ],
+      "explanation": "On ajoute successivement 2, 3, 4, 5 puis 6."
+    },
+    {
+      "id": 45,
+      "category": "Mystery",
+      "difficulty": "hard",
+      "title": "La photographe",
+      "questionType": "multipleChoice",
+      "question": "Une femme a « tiré » sur son mari, l'a plongé dans un bain liquide pendant 5 minutes puis l'a « pendu ». Plus tard, ils ont dîné ensemble. Comment est-ce possible ?",
+      "options": ["C'était un rêve", "Il a survécu", "Elle était photographe", "C'étaient des acteurs"],
+      "correctAnswer": "Elle était photographe",
+      "knownWrongAnswers": ["C'était un rêve", "Il a survécu", "C'étaient des acteurs"],
+      "hint": [
+        "Double sens des mots.",
+        "Pensez au développement d'une photo argentique.",
+        "Elle était 'photographe'."
+      ],
+      "explanation": "Elle a pris une photo, l'a développée dans un bain puis suspendue pour sécher."
+    },
+    {
+      "id": 46,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "Sans morsure",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui a beaucoup de dents mais ne peut pas mordre ?",
+      "correctAnswer": "Peigne",
+      "knownWrongAnswers": ["fermeture éclair", "scie", "engrenage", "requin"],
+      "hint": [
+        "Sert à coiffer les cheveux.",
+        "Possède une rangée de dents.",
+        "Commence par 'P' et finit par 'e'."
+      ],
+      "explanation": "Un peigne a des dents mais ne mord pas."
+    },
+    {
+      "id": 47,
+      "category": "Numbers",
+      "difficulty": "medium",
+      "title": "Compte à rebours",
+      "questionType": "textInput",
+      "question": "100, 90, 80, ?",
+      "correctAnswer": "70",
+      "knownWrongAnswers": ["75", "60", "85"],
+      "hint": [
+        "Soustrayez toujours le même montant.",
+        "Enlevez dix à quatre-vingts.",
+        "Le résultat est 70."
+      ],
+      "explanation": "Chaque nombre diminue de dix."
+    },
+    {
+      "id": 48,
+      "category": "Tricks",
+      "difficulty": "hard",
+      "title": "La partie de pêche",
+      "questionType": "textInput",
+      "question": "Deux pères et deux fils partent pêcher et attrapent 3 poissons. Chacun repart avec un poisson. Comment est-ce possible ?",
+      "correctAnswer": "Il y avait 3 personnes",
+      "knownWrongAnswers": ["4 personnes", "quatre personnes", "ils ont partagé", "un poisson a été coupé"],
+      "hint": [
+        "Certaines personnes cumulent deux rôles.",
+        "Pensez à trois générations : grand-père, père et fils.",
+        "Il y avait '3 personnes' au total."
+      ],
+      "explanation": "Le groupe était composé d'un grand-père, de son fils (père) et de son petit-fils (fils)."
+    },
+    {
+      "id": 49,
+      "category": "Mystery",
+      "difficulty": "medium",
+      "title": "Le déjeuner tardif",
+      "questionType": "multipleChoice",
+      "question": "Un banquier a été retrouvé mort dans son bureau. Les suspects étaient sa secrétaire, son comptable et son associé. La secrétaire a dit qu'elle répondait aux mails. Le comptable a dit qu'il vérifiait les chiffres. L'associé a dit qu'il déjeunait à 21 h. Qui ment ?",
+      "options": ["La secrétaire", "Le comptable", "L'associé"],
+      "correctAnswer": "L'associé",
+      "knownWrongAnswers": ["La secrétaire", "Le comptable"],
+      "hint": [
+        "Regardez l'heure indiquée.",
+        "À quel moment de la journée se situe 21 h ?",
+        "C'est 'L'associé' qui prétend déjeuner à 21 h."
+      ],
+      "explanation": "Déjeuner à 21 heures est invraisemblable."
+    },
+    {
+      "id": 50,
+      "category": "Tricks",
+      "difficulty": "easy",
+      "title": "Casser pour utiliser",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qu'il faut casser avant de pouvoir l'utiliser ?",
+      "correctAnswer": "Œuf",
+      "knownWrongAnswers": ["noix de coco", "verre", "promesse", "bâton lumineux", "code"],
+      "hint": [
+        "Courant au petit-déjeuner.",
+        "On le prépare au plat, à la coque ou brouillé.",
+        "Commence par 'Œ' (ou 'O') et finit par 'f'."
+      ],
+      "explanation": "Il faut casser la coquille d'un œuf pour l'utiliser."
+    },
+    {
+      "id": 51,
+      "category": "Numbers",
+      "difficulty": "hard",
+      "title": "Suite de Fibonacci",
+      "questionType": "textInput",
+      "question": "1, 1, 2, 3, 5, 8, ?",
+      "correctAnswer": "13",
+      "knownWrongAnswers": ["10", "11", "12", "14"],
+      "hint": [
+        "Additionnez les deux termes précédents.",
+        "Faites la somme de 5 et 8.",
+        "5 + 8 donne 13."
+      ],
+      "explanation": "Chaque terme est la somme des deux précédents (suite de Fibonacci)."
+    },
+    {
+      "id": 52,
+      "category": "wordplay",
+      "difficulty": "medium",
+      "title": "À vous, mais surtout aux autres",
+      "questionType": "textInput",
+      "question": "Qu'est-ce qui vous appartient mais que les autres utilisent plus souvent que vous ?",
+      "correctAnswer": "Votre prénom",
+      "knownWrongAnswers": ["argent", "voiture", "téléphone", "maison"],
+      "hint": [
+        "On l'emploie pour s'adresser à vous.",
+        "Vous le portez depuis votre naissance.",
+        "La réponse est 'Votre prénom' (ou 'Votre nom')."
+      ],
+      "explanation": "Les autres utilisent votre prénom plus souvent que vous ne le dites vous-même."
+    }
+  ]
+}
