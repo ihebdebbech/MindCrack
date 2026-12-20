@@ -7,42 +7,33 @@
 
 import SwiftUI
  
-struct LevelHeader: View {
+struct LevelHeaderView: View {
+    var levelManager: LevelManager = LevelManager.shared
     var body: some View {
         HStack(spacing: 16) {
             // Level Badge
             ZStack {
                 Circle()
-                    .fill(Color(red: 0.85, green: 0.35, blue: 0.45))
+                    .fill(Color("AppPrimary"))
                     .frame(width: 60, height: 60)
-                Text("14")
+                Text(String(levelManager.userLevel))
                     .font(.system(size: 22, weight: .bold))
                     .foregroundColor(.white)
             }
             
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Text("Sharp selection")
+                    Text("level.title")
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundColor(.white)
                     Spacer()
-                    Text("640/900 XP")
+                    Text(String(levelManager.userXP))
                         .font(.system(size: 12))
                         .foregroundColor(.gray)
                 }
                 
                 // XP Progress Bar
-                GeometryReader { geo in
-                    ZStack(alignment: .leading) {
-                        Capsule()
-                            .fill(Color.white.opacity(0.15))
-                            .frame(height: 8)
-                        Capsule()
-                            .fill(Color(red: 0.85, green: 0.35, blue: 0.45))
-                            .frame(width: geo.size.width * (640.0 / 900.0), height: 8)
-                    }
-                }
-                .frame(height: 8)
+                ProgressBar(progress: levelManager.levelProgress)
             }
         }
         .padding(.horizontal)

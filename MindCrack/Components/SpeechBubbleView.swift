@@ -7,6 +7,32 @@
 
 import SwiftUI
 
+
+struct SpeechBubbleView: View {
+    let speechText: String
+    private let tailWidth: CGFloat = 20
+    var body: some View {
+        HStack(alignment: .center, spacing: 0) {
+            Text(speechText)
+                        .font(.system(size: 19, weight: .bold)) // Slightly larger font for better balance
+                        .multilineTextAlignment(.center)
+                        .foregroundStyle(.black)
+                        .lineLimit(nil)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.vertical, 32) // Increased top/bottom padding for height
+                        .padding(.leading, 24) // Increased left padding
+                        .padding(.trailing, 24 + tailWidth) // Increased right padding (accounts for tail)
+                        .frame(maxWidth: .infinity, alignment: .center)
+                        .background {
+                            SpeechBubbleShape(cornerRadius: 26, tailWidth: tailWidth, tailHeight: 32)
+                                .fill(Color.white)
+                        }
+            
+        }
+        .padding(.horizontal,4)
+    }
+}
+
 struct SpeechBubbleShape: Shape {
     var cornerRadius: CGFloat = 20
     var tailWidth: CGFloat = 20

@@ -1,0 +1,42 @@
+
+{
+  "categories": [
+    {
+      "id": 1,
+      "categoryName": "Mystery",
+      "categoryIcon": "ic_fingerprint",
+      "categoryColor1": "DarkBrown",
+      "categoryColor2": "LightBrown"
+    },
+    {
+      "id": 2,
+      "categoryName": "geography",
+      "categoryIcon": "ic_world",
+      "categoryColor1": "DarkGreen",
+      "categoryColor2": "LightGreen"
+    },
+    {
+      "id": 3,
+      "categoryName": "wordplay",
+      "categoryIcon": "ic_abc",
+      "categoryColor1": "DarkCyan",
+      "categoryColor2": "LightCyan"
+    },
+    {
+      "id": 4,
+      "categoryName": "Numbers",
+      "categoryIcon": "ic_puzzle_white",
+      "categoryColor1": "DarkBlue",
+      "categoryColor2": "LightBlue"
+    },
+    {
+      "id": 5,
+      "categoryName": "Tricks",
+      "categoryIcon": "ic_target_arrow_white",
+      "categoryColor1": "DarkYellow",
+      "categoryColor2": "LightYellow"
+    },
+  
+]
+}
+

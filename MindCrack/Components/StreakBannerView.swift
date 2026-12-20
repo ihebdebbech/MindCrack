@@ -14,19 +14,24 @@ struct StreakBannerView: View {
         HStack(spacing: 12) {
             Image(systemName: "flame.fill")
                 .font(.title2)
-                .foregroundStyle(.orange)
+                .foregroundStyle(.darkOrange)
                 .symbolEffect(.bounce, options: .repeating) // iOS 17 bounce
             
             VStack(alignment: .leading, spacing: 2) {
-                Text("Streak Increased!")
+                Text("streak.banner.title")
                     .font(.caption)
                     .fontWeight(.bold)
                     .foregroundStyle(.white.opacity(0.8))
-                
-                Text("\(streakCount) Days in a row! 🔥")
-                    .font(.headline)
-                    .fontWeight(.heavy)
-                    .foregroundStyle(.white)
+                HStack{
+                    Text(.streakDaysInARow(streakCount))                        .font(.headline)
+                        .fontWeight(.heavy)
+                        .foregroundStyle(.white)
+//                    Image(systemName: "flame.fill")
+//                        .font(.title2)
+//                        .foregroundStyle(.darkOrange)
+//                        .symbolEffect(.bounce, options: .repeating)
+//                        .frame(wid)
+                }
             }
             
             Spacer()
@@ -35,7 +40,11 @@ struct StreakBannerView: View {
         .padding(.horizontal, 16)
         .background {
             RoundedRectangle(cornerRadius: 18, style: .continuous)
-                .fill(Color("DarkGrey"))
+                .fill((LinearGradient(
+                    colors: [.lightOrange,.darkOrange],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                )))
                 .overlay(
                     RoundedRectangle(cornerRadius: 18)
                         .stroke(Color.orange.opacity(0.6), lineWidth: 1.5)
@@ -43,5 +52,6 @@ struct StreakBannerView: View {
                 .shadow(color: Color.orange.opacity(0.3), radius: 10, y: 4)
         }
         .padding(.horizontal)
+        .sensoryFeedback(.success, trigger: streakCount) // iOS 17 Notification Haptic
     }
 }
